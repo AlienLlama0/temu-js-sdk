@@ -1,0 +1,27 @@
+{
+  "name": "temu-sdk",
+  "version": "1.0.1",
+  "description": "Temu Seller SDK",
+  "main": "dist/index.mjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsup src/index.ts --dts --format esm,cjs",
+    "dev": "tsup src/index.ts --dts --format esm,cjs --watch",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ecommerce",
+    "Temu"
+  ],
+  "author": "AlienLlama",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.6.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.1"
+  }
+}
