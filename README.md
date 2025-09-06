@@ -6,17 +6,17 @@ An unofficial TypeScript/JavaScript SDK for interacting with the [Temu OpenAPI](
 >⚠️ Important: This SDK currently supports only the US Temu OpenAPI endpoints. EU and Global endpoints are not implemented.
 
 ## 🚀 Installation
-```
-npm install temu-sdk
+```bash
+npm install temu-js-sdk
 # or
-yarn add temu-sdk
+yarn add temu-js-sdk
 # or
-pnpm add temu-sdk
+pnpm add temu-js-sdk
 ```
 
 ## ⚡ Quick Start
 
-```
+```javascript
 import dotenv from 'dotenv'
 import TemuClient from 'temu-sdk'
 
@@ -48,7 +48,7 @@ const temu = new TemuClient({
 | `headers`     | `Record<string,string>` | ❌        | `{}`                                           | Extra headers (e.g. custom proxy headers, `x-make-apikey`, debug headers) |
 
 ## 📦 Example: Using with a Proxy
-```
+```javascript
 const temu = new TemuClient({
   appKey: "xxx",
   appSecret: "yyy",
@@ -79,7 +79,7 @@ Each group exposes methods corresponding to Temu API operations.
 
 ## 🛠 Advanced: Direct Request (Escape Hatch)
 If an endpoint is not yet implemented, you can call the low-level method:
-```
+```javascript
 const result = await client._request("temu.custom.method", {
   param1: "value",
   param2: "value",
