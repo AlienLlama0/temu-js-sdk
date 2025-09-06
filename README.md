@@ -7,11 +7,11 @@ An unofficial TypeScript/JavaScript SDK for interacting with the [Temu OpenAPI](
 
 ## 🚀 Installation
 ```bash
-npm install temu-js-sdk
+npm install temu-sdk
 # or
-yarn add temu-js-sdk
+yarn add temu-sdk
 # or
-pnpm add temu-js-sdk
+pnpm add temu-sdk
 ```
 
 ## ⚡ Quick Start
